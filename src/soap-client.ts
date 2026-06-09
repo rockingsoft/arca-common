@@ -106,7 +106,7 @@ export async function soapCall(
   const headers: Record<string, string> = {
     'Content-Type': 'text/xml; charset=utf-8',
   };
-  if (opts?.soapAction) {
+  if (opts?.soapAction !== undefined) {
     headers['SOAPAction'] = `"${opts.soapAction}"`;
   }
 
